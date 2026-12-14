@@ -4,3 +4,4 @@ monitor.log
 *.png
 .venv/
 __pycache__/
+capturas/
