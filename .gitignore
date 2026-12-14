@@ -1,0 +1,6 @@
+.env
+state.json
+monitor.log
+*.png
+.venv/
+__pycache__/
